@@ -34,6 +34,12 @@ ai_agent = create_agent("openai:gpt-5.5", tools=[ss_tool], system_prompt="you ar
 
 @app.post("/voice-chat")
 async def voice_chat( file : UploadFile = File(...) ):
+    
+    # Receive audio from UI
+
+    # Transcribe audio to text using OpenAI's transcription model
+
+    # Send to AI agent for processing and get response
 
     AUDIO_FILE_FORMATS = [ ".mp3", ".mp4", ".mpeg", ".wav", ".webm", ".flac", ".m4a" ]
     filename = file.filename
@@ -62,10 +68,6 @@ async def voice_chat( file : UploadFile = File(...) ):
         ]
     })
 
-
-
-
-
-    return { "data": ai_response }
+    return { "data": ai_response["messages"][-1].content }
 
 
