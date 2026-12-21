@@ -1,0 +1,16 @@
+Course 1:
+name: ReactJS
+type: recorded classes
+technologies: html, css, bootstrap, js, reactjs, project, git and github
+syllabus: https://ss.co/reactjs-course-syllabus
+demo: https://yt.com/ss-reactjs-demo
+project: amazon clone and deployment on aws
+
+Course 2:
+name: GenAI, AI Engineer
+type: live classes
+technologies: python, sql, llms, genai, rag, langchain, langraph, crewai, git and github
+syllabus: https://ss.co/genai-course-syllabus
+demo: https://yt.com/genia-demo
+projects:  resume builder, RAG, Sales agent, Support agent
+timings: 8PM IST, zoom classes, 3 months duration

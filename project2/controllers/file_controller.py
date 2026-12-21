@@ -8,9 +8,9 @@ files_service = FilesService()
 
 
 @file_router.post("/upload")
-def upload( file : UploadFile = File(...) ):
+async def upload( file : UploadFile = File(...) ):
     
-    file_service_response = files_service.upload_file(file)
+    file_service_response = await files_service.upload_file(file)
 
     return { "message": "upload completed", "status": "success", "file": file, "file_service_response": file_service_response }
 
