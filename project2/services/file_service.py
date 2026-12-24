@@ -1,5 +1,5 @@
 from fastapi import UploadFile
-from constants.constanats import RAG_FILES_ALLOWED_FILES, RAG_FILES_UPLOAD_FOLDER
+from constants.constanats import RAG_FILES_ALLOWED_FILES, RAG_FILES_UPLOAD_FOLDER, CHROMA_DB_COLLECTION_NAME, CHROMA_DB_FOLDER
 import os
 import uuid
 from langchain_community.document_loaders import TextLoader, PyPDFLoader, Docx2txtLoader
@@ -38,7 +38,7 @@ class FilesService:
 
         embed_generator = get_embed_generator()
 
-        chroma_db = Chroma(  persist_directory="chroma_db", collection_name="ss_courses", embedding_function=embed_generator)
+        chroma_db = Chroma(  persist_directory=CHROMA_DB_FOLDER, collection_name=CHROMA_DB_COLLECTION_NAME, embedding_function=embed_generator)
         await chroma_db.aadd_documents(chunks)
 
         return chunks

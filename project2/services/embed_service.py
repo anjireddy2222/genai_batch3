@@ -2,4 +2,4 @@ from langchain_openai import OpenAIEmbeddings
 
 
 def get_embed_generator():
-    return OpenAIEmbeddings(api_key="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")
+    return OpenAIEmbeddings(api_key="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")
